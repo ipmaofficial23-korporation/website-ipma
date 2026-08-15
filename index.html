@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPMA MADRASAH</title>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Amiri:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.qBqfHpGDFMWng7-SHCspFwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
+                width="67" height="67" alt="Logo" class="logo-img">
+            <img src="src/Logo IPMA.jpg" width="67" height="67" class="logo-text-img">
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#vision">Visi & Misi</a></li>
+            <li><a href="#structure">Struktur</a></li>
+            <li><a href="#programs">Program</a></li>
+            <li><a href="#gallery">Galeri</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+        <button class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <!--hero section-->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-award"></i>
+                IKATAN PELAJAR MADRASAH ALIYAH
+            </div>
+            <h1>
+                Membangun Generasi Muda yang
+                <span class="typing-text"></span>
+            </h1>
+            <p>
+                IPMA adalah laboratorium kreativitas untuk mengasah potensi dan kepemimpinanmu. Kami tak hanya
+                menyiapkanmu untuk hari ini, tapi menempa langkahmu menuju masa depan gemilang
+            </p>
+            <div class="hero-buttons">
+                <a href="#programs" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i>
+                    Jelajahi Program
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-envelope"></i>
+                    Hubungi Kami
+                </a>
+                <div class="hero-card" id="docCard" style="cursor: pointer; position: relative;">
+                    <div class="hero-card-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>DOKUMENTASI</h3>
+                    <p>melihat kegiatan madrasah disini</p>
+
+                    <!-- Popup Pilihan (hidden default) -->
+                    <div id="docPopup" style="
+        display: none;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background: var(--glass);
+        backdrop-filter: blur(15px);
+        border: 1px solid var(--glass-border);
+        border-radius: 16px;
+        padding: 1.2rem;
+        z-index: 10;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        white-space: nowrap;
+    ">
+                        <p style="margin-bottom: 0.8rem; font-weight: 500;">Pilih Folder Dokumentasi</p>
+                        <div style="display: flex; gap: 0.5rem; justify-content: center;">
+                            <a href="https://drive.google.com/drive/folders/1QzhhxEfpvih2QqhkLoOzMQpVCFlTY0Tf?usp=drive_link"
+                                target="_blank" class="btn btn-primary"
+                                style="font-size: 0.75rem; padding: 0.3rem 1rem; border-radius: 50px;">
+                                📂 Folder 1
+                            </a>
+                            <a href="https://drive.google.com/drive/folders/1QzhhxEfpvih2QqhkLoOzMQpVCFlTY0Tf?usp=drive_link"
+                                target="_blank" class="btn btn-secondary"
+                                style="font-size: 0.75rem; padding: 0.3rem 1rem; border-radius: 50px;">
+                                📂 Folder 2
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-card" data-url="#" style="cursor: pointer;">
+                    <div class="hero-card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>DIVISI IPMA</h3>
+                    <p>ARA DIVISI TERBAIK MADRASAHk</p>
+                </div>
+                <div class="hero-card" data-url="#" style="cursor: pointer;">
+                    <div class="hero-card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>BELUM ADA</h3>
+                    <p>masih kosong</p>
+                </div>
+                <div class="hero-card" data-url="https://chug-spylt.vercel.app/" style="cursor: pointer;">
+                    <div class="hero-card-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>BERITA</h3>
+                    <p>LIHAT BERITA TERBARU DISINI</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-header reveal">
+            <h2>Tentang IPMA</h2>
+        </div>
+        <div class="about-content">
+            <div class="about-images reveal">
+                <div class="about-img about-img-1">
+                    <img src="src/IMG_9313.JPEG" alt="Kegiatan OSIS">
+                </div>
+                <div class="about-img about-img-2">
+                    <img src="src/IMG_9352.JPEG" width="30" height="30" alt="Pidato Ketua OSIS">
+                </div>
+            </div>
+            <div class="about-text reveal">
+                <h3>Wadah Aspirasi dan Pengembangan Potensi Santri</h3>
+                <p>
+                    Di IPMA (Ikatan Pelajar Madrasah Aliyah), kami percaya bahwa suara santri adalah penggerak
+                    perubahan. Lebih dari sekadar organisasi, IPMA adalah wadah bagi kamu yang berani bermimpi, mengasah
+                    kepemimpinan, dan menggali potensi diri tanpa batas.
+                </p>
+                <p>
+                    Bersama kami, setiap aspirasi tidak akan berhenti di lisan saja, melainkan diwujudkan menjadi aksi
+                    yang bermakna. Kami berkomitmen mengubah setiap tantangan menjadi tangga prestasi yang mengesankan.
+                    Mari berproses bersama untuk tumbuh menjadi generasi santri yang tangguh, kreatif, dan sepenuhnya
+                    siap menaklukkan tantangan masa depan!
+                </p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">47</span>
+                        <span class="stat-label">Anggota Aktif</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Program Kerja</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">7</span>
+                        <span class="stat-label">Divisi</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission Section + Motto -->
+    <section class="vision-mission" id="vision">
+        <div class="section-header reveal">
+            <h2>Visi & Misi</h2>
+        </div>
+        <div class="vm-cards">
+            <div class="vm-card vision reveal">
+                <div class="vm-icon">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <h3>Visi</h3>
+                <p>
+                    Mewujudkan santri MA TQ Al-Imam Ashim yang berakhlak mulia, disiplin, dan
+                    memiliki profesionalitas tinggi, serta unggul dalam bidang hafalan Al-Qur'an, akademik,
+                    maupun non-akademik. Selain itu, menjadi wadah pengembangan minat dan bakat santri,
+                    menjaga lingkungan madrasah yang bersih dan nyaman, serta melanjutkan program kerja
+                    IPMA periode sebelumnya secara berkesinambungan.
+                </p>
+            </div>
+            <div class="vm-card mission reveal">
+                <div class="vm-icon">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <h3>Misi</h3>
+                <ul>
+                    <li>Meningkatkan keimanan dan ketakwaan kepada Allah SWT sebagai landasan utama dalam setiap
+                        kegiatan</li>
+                    <li>Mengembangkan minat, bakat, serta potensi yang dimiliki oleh seluruh santri melalui
+                        program-program yang inovatif</li>
+                    <li>Meningkatkan kinerja IPMA MA TQ Al-Imam Ashim agar lebih berkualitas, profesional, dan
+                        berintegritas</li>
+                    <li>Menumbuhkan komunikasi yang efektif serta solidaritas yang kuat antara pihak sekolah, guru, dan
+                        santri</li>
+                    <li>Menjaga keharmonisan dan ketertiban lingkungan madrasah demi menciptakan suasana belajar yang
+                        nyaman dan kondusif</li>
+                </ul>
+            </div>
+        </div>
+        <!-- MOTTO -->
+        <div class="motto-block reveal">
+            <p><i class="fas fa-quote-right"></i> Menjadi lilin yang tak pernah padam sebelum terang itu datang <i
+                    class="fas fa-quote-left"></i></p>
+        </div>
+    </section>
+
+    <section class="structure" id="structure">
+        <div class="section-header reveal">
+            <span class="badge">Pengurus Inti</span>
+            <h2>Struktur Organisasi <span class="gradient-text">IPMA</span></h2>
+            <div class="header-line"></div>
+            <p class="subtitle">Bergerak, Berkolaborasi, dan Berprestasi</p>
+        </div>
+
+        <!-- Penasihat & Pembina dengan floating effect -->
+        <div class="floating-container">
+            <div class="floating-card advisor reveal">
+                <div class="floating-icon"><i class="fas fa-user-tie"></i></div>
+                <div class="floating-content">
+                    <h4>Dr. Amiril Mueminin, M.Pd.I.</h4>
+                    <p>Penasehat</p>
+                    <div class="glow-effect"></div>
+                </div>
+            </div>
+            <div class="floating-card pembina reveal">
+                <div class="floating-icon"><i class="fas fa-chalkboard-user"></i></div>
+                <div class="floating-content">
+                    <h4>Akbar Ismail, S.Ag.</h4>
+                    <p>Pembina</p>
+                    <div class="glow-effect"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hierarki Inti dengan garis sambung -->
+        <div class="hierarchy">
+            <div class="hierarchy-line top-line"></div>
+
+            <!-- Ketua -->
+            <div class="node node-root reveal">
+                <div class="node-card crown">
+                    <div class="node-avatar"><i class="fas fa-crown"></i></div>
+                    <h3>Rahmat Raihan</h3>
+                    <span>Ketua IPMA</span>
+                    <div class="node-badge">LEADER</div>
+                </div>
+            </div>
+
+            <div class="hierarchy-line vertical"></div>
+
+            <!-- Wakil Ketua -->
+            <div class="node node-secondary reveal">
+                <div class="node-card">
+                    <div class="node-avatar"><i class="fas fa-user-check"></i></div>
+                    <h3>Fathur Mukhlis Ash-Shiddiqy</h3>
+                    <span>Wakil Ketua</span>
+                </div>
+            </div>
+
+            <div class="hierarchy-line vertical"></div>
+
+            <!-- 4 Pilar Utama -->
+            <div class="pillars">
+                <div class="node reveal">
+                    <div class="node-card">
+                        <div class="node-avatar"><i class="fas fa-file-alt"></i></div>
+                        <h4>Ahmad Faiz Hisyam</h4>
+                        <span>Sekretaris</span>
+                    </div>
+                </div>
+                <div class="node reveal">
+                    <div class="node-card">
+                        <div class="node-avatar"><i class="fas fa-file-signature"></i></div>
+                        <h4>Ikhwalun Fattah abbas</h4>
+                        <span>Wakil Sekretaris</span>
+                    </div>
+                </div>
+                <div class="node reveal">
+                    <div class="node-card">
+                        <div class="node-avatar"><i class="fas fa-coins"></i></div>
+                        <h4>Muhammad Nhebuqa Nezhaar</h4>
+                        <span>Bendahara</span>
+                    </div>
+                </div>
+                <div class="node reveal">
+                    <div class="node-card">
+                        <div class="node-avatar"><i class="fas fa-chart-pie"></i></div>
+                        <h4>Muhammad Alif Rahman Diennur</h4>
+                        <span>Wakil Bendahara</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Divisi Title dengan animasi -->
+        <div class="divisions-title reveal">
+            <div class="title-decoration">
+                <i class="fas fa-layer-group"></i>
+                <h3>Divisi & Departemen</h3>
+                <div class="title-line"></div>
+            </div>
+            <p>7 Divisi Unggulan yang Bergerak Aktif</p>
+        </div>
+
+        <!-- Grid Divisi Modern -->
+        <div class="modern-grid">
+            <!-- Divisi Pendidikan -->
+            <div class="modern-card reveal">
+                <div class="card-header" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h4>Pendidikan</h4>
+                </div>
+                <div class="card-body">
+                    <div class="coordinator-group">
+                        <div class="coord-badge"><i class="fas fa-star"></i> Koordinator: Alfi Muhammad Meira</div>
+                        <div class="coord-badge"><i class="fas fa-star-half-alt"></i> Wakil: Muhammad Zakwan Ilman</div>
+                    </div>
+                    <div class="member-group">
+                        <span class="member-tag">Muhammad Arlank Syaputra</span>
+                        <span class="member-tag">Syarifnur Alqodri</span>
+                        <span class="member-tag">Ahmad Adn Zakir</span>
+                        <span class="member-tag">Rais Antarun Izzam</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divisi Humas -->
+            <div class="modern-card reveal">
+                <div class="card-header" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <i class="fas fa-bullhorn"></i>
+                    <h4>Hubungan Masyarakat</h4>
+                </div>
+                <div class="card-body">
+                    <div class="coordinator-group">
+                        <div class="coord-badge"><i class="fas fa-star"></i> Koordinator: Mohammad Sabri</div>
+                        <div class="coord-badge"><i class="fas fa-star-half-alt"></i> Wakil: Ahmad Iqro Mauladan Zahlan
+                        </div>
+                    </div>
+                    <div class="member-group">
+                        <span class="member-tag">Ikhwanul Fattah Abbas</span>
+                        <span class="member-tag">Aiman Taufiqurrahman</span>
+                        <span class="member-tag">Muhammad Wildan Hanif</span>
+                        <span class="member-tag">Muhammad Fathul Faiz</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divisi Olahraga & Kesehatan -->
+            <div class="modern-card reveal">
+                <div class="card-header" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <i class="fas fa-futbol"></i>
+                    <h4>Olahraga & Kesehatan</h4>
+                </div>
+                <div class="card-body">
+                    <div class="coordinator-group">
+                        <div class="coord-badge"><i class="fas fa-star"></i> Koordinator: Muhammmad Aditiya</div>
+                        <div class="coord-badge"><i class="fas fa-star-half-alt"></i> Wakil: Muhammad Rifat Taha</div>
+                    </div>
+                    <div class="member-group">
+                        <span class="member-tag">Muhammad Rifqi Razi Altaf</span>
+                        <span class="member-tag">Muhammad Ilman Zuhriy Rahman</span>
+                        <span class="member-tag">Muhammmad Fakhri Doni</span>
+                        <span class="member-tag">Muhammad Amirul Khair</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divisi Kebersihan -->
+            <div class="modern-card reveal">
+                <div class="card-header" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                    <i class="fas fa-broom"></i>
+                    <h4>Kebersihan</h4>
+                </div>
+                <div class="card-body">
+                    <div class="coordinator-group">
+                        <div class="coord-badge"><i class="fas fa-star"></i> Koordinator: Nur Fakhri Irsyad</div>
+                        <div class="coord-badge"><i class="fas fa-star-half-alt"></i> Wakil: A.Muh.Dzaky Almer Ismail
+                        </div>
+                    </div>
+                    <div class="member-group">
+                        <span class="member-tag">Muhammmad Akrom</span>
+                        <span class="member-tag">Muhammad Aidil Alfareza</span>
+                        <span class="member-tag">Adibul Ahkam Yunani</span>
+                        <span class="member-tag">Nushair Natsir</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divisi Keamanan -->
+            <div class="modern-card reveal">
+                <div class="card-header" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>Keamanan</h4>
+                </div>
+                <div class="card-body">
+                    <div class="coordinator-group">
+                        <div class="coord-badge"><i class="fas fa-star"></i> Koordinator: Muhammad Dzaky</div>
+                        <div class="coord-badge"><i class="fas fa-star-half-alt"></i> Wakil: Muhammad Rafiq Aulia</div>
+                    </div>
+                    <div class="member-group">
+                        <span class="member-tag">Miftahurrahman</span>
+                        <span class="member-tag">Nofariq Rakha Yuanda</span>
+                        <span class="member-tag">Dolby</span>
+                        <span class="member-tag">Al Yusran Tahir</span>
+                        <span class="member-tag">Muhammad Alfaiz</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divisi Lingkungan Hidup -->
+            <div class="modern-card reveal">
+                <div class="card-header" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                    <i class="fas fa-leaf"></i>
+                    <h4>Lingkungan Hidup</h4>
+                </div>
+                <div class="card-body">
+                    <div class="coordinator-group">
+                        <div class="coord-badge"><i class="fas fa-star"></i> Koordinator: Muhammad Arif Arriyuqari Adam
+                        </div>
+                        <div class="coord-badge"><i class="fas fa-star-half-alt"></i> Wakil: Faiz Abyan Efendy</div>
+                    </div>
+                    <div class="member-group">
+                        <span class="member-tag">Nur Muhammad Tanwir</span>
+                        <span class="member-tag">Ahmad Fabiyan</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divisi Perlengkapan -->
+            <div class="modern-card reveal">
+                <div class="card-header" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">
+                    <i class="fas fa-toolbox"></i>
+                    <h4>Perlengkapan</h4>
+                </div>
+                <div class="card-body">
+                    <div class="coordinator-group">
+                        <div class="coord-badge"><i class="fas fa-star"></i> Koordinator: Muhammad Fathan Ramzani Usman
+                        </div>
+                        <div class="coord-badge"><i class="fas fa-star-half-alt"></i> Wakil: Andi Muhammad Afzal Walinga
+                        </div>
+                    </div>
+                    <div class="member-group">
+                        <span class="member-tag">Muhammad Alif Erste Mario Alviza Putra Pratama</span>
+                        <span class="member-tag">Nashri Fauzan Ramadany Mony</span>
+                        <span class="member-tag">Muhammad Fahmi</span>
+                        <span class="member-tag">Muhammad Maftuh Syauqi</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs" id="programs">
+        <div class="section-header reveal">
+            <h2>Program Kerja</h2>
+        </div>
+        <div class="programs-grid">
+            <div class="program-card reveal">
+                <div class="program-img">
+                    <img src="https://via.placeholder.com/400x250?text=Workshop+Kreatif" alt="Workshop Kreatif">
+                </div>
+                <div class="program-content">
+                    <span class="program-tag">Workshop</span>
+                    <h3>Workshop Kreatif</h3>
+                    <p>Pelatihan keterampilan seni, kerajinan tangan, dan kreativitas untuk mengembangkan bakat siswa.
+                    </p>
+                    <div class="program-date">
+                        <i class="fas fa-calendar"></i>
+                        <span>Setiap bulan</span>
+                    </div>
+                </div>
+            </div>
+            <div class="program-card reveal">
+                <div class="program-img">
+                    <img src="https://via.placeholder.com/400x250?text=Donor+Darah" alt="Donor Darah">
+                </div>
+                <div class="program-content">
+                    <span class="program-tag">Sosial</span>
+                    <h3>Donor Darah Sukarela</h3>
+                    <p>Kegiatan donor darah bekerjasama dengan PMI untuk membantu sesama yang membutuhkan.</p>
+                    <div class="program-date">
+                        <i class="fas fa-calendar"></i>
+                        <span>2x per tahun</span>
+                    </div>
+                </div>
+            </div>
+            <div class="program-card reveal">
+                <div class="program-img">
+                    <img src="https://via.placeholder.com/400x250?text=Festival+Sekolah" alt="Festival Sekolah">
+                </div>
+                <div class="program-content">
+                    <span class="program-tag">Event</span>
+                    <h3>Festival Sekolah</h3>
+                    <p>Acara tahunan yang menampilkan berbagai pertunjukan seni, musik, dan budaya dari siswa.</p>
+                    <div class="program-date">
+                        <i class="fas fa-calendar"></i>
+                        <span>Desember 2026</span>
+                    </div>
+                </div>
+            </div>
+            <div class="program-card reveal">
+                <div class="program-img">
+                    <img src="https://via.placeholder.com/400x250?text=Bakti+Sosial" alt="Bakti Sosial">
+                </div>
+                <div class="program-content">
+                    <span class="program-tag">Lingkungan</span>
+                    <h3>Bakti Sosial & Peduli Lingkungan</h3>
+                    <p>Kegiatan membersihkan lingkungan, menanam pohon, dan membantu masyarakat sekitar.</p>
+                    <div class="program-date">
+                        <i class="fas fa-calendar"></i>
+                        <span>Rutin</span>
+                    </div>
+                </div>
+            </div>
+            <div class="program-card reveal">
+                <div class="program-img">
+                    <img src="https://via.placeholder.com/400x250?text=Leadership+Training" alt="Leadership Training">
+                </div>
+                <div class="program-content">
+                    <span class="program-tag">Pelatihan</span>
+                    <h3>Leadership Training</h3>
+                    <p>Pelatihan kepemimpinan untuk mengembangkan soft skill dan kemampuan memimpin siswa.</p>
+                    <div class="program-date">
+                        <i class="fas fa-calendar"></i>
+                        <span>Agustus 2024</span>
+                    </div>
+                </div>
+            </div>
+            <div class="program-card reveal">
+                <div class="program-img">
+                    <img src="https://via.placeholder.com/400x250?text=Olimpiade" alt="Olimpiade">
+                </div>
+                <div class="program-content">
+                    <span class="program-tag">Olahraga</span>
+                    <h3>Olimpiade Antar Kelas</h3>
+                    <p>Kompetisi olahraga antar kelas untuk memupuk sportivitas dan kebersamaan.</p>
+                    <div class="program-date">
+                        <i class="fas fa-calendar"></i>
+                        <span>Oktober 2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ========== TESTIMONI SECTION ========== -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-header reveal">
+            <h2>Apa Kata Mereka</h2>
+        </div>
+
+        <div class="testimonial-container">
+            <div class="testimonial-grid">
+                <!-- Tempat gambar (diisi oleh JS) -->
+                <div class="image-container" id="testimonialImages"></div>
+
+                <!-- Konten teks + tombol -->
+                <div class="testimonial-content">
+                    <div class="testimonial-text" id="testimonialText">
+                        <h3 class="t-name"></h3>
+                        <p class="t-designation"></p>
+                        <p class="t-quote"></p>
+                    </div>
+                    <div class="testimonial-arrows">
+                        <button class="t-arrow t-prev" id="prevBtn">
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                        <button class="t-arrow t-next" id="nextBtn">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="section-header reveal">
+            <h2>Galeri Kegiatan</h2>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item reveal"
+                onclick="openLightbox('https://via.placeholder.com/800x600?text=Galeri+1')">
+                <img src="https://via.placeholder.com/800x600?text=Galeri+1" alt="Kegiatan 1">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item reveal"
+                onclick="openLightbox('https://via.placeholder.com/400x300?text=Galeri+2')">
+                <img src="https://via.placeholder.com/400x300?text=Galeri+2" alt="Kegiatan 2">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item reveal"
+                onclick="openLightbox('https://via.placeholder.com/400x300?text=Galeri+3')">
+                <img src="https://via.placeholder.com/400x300?text=Galeri+3" alt="Kegiatan 3">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item reveal"
+                onclick="openLightbox('https://via.placeholder.com/800x400?text=Galeri+4')">
+                <img src="https://via.placeholder.com/800x400?text=Galeri+4" alt="Kegiatan 4">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item reveal"
+                onclick="openLightbox('https://via.placeholder.com/400x500?text=Galeri+5')">
+                <img src="https://via.placeholder.com/400x500?text=Galeri+5" alt="Kegiatan 5">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            <div class="gallery-item reveal"
+                onclick="openLightbox('https://via.placeholder.com/400x300?text=Galeri+6')">
+                <img src="https://via.placeholder.com/400x300?text=Galeri+6" alt="Kegiatan 6">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-header reveal">
+            <h2>Hubungi Kami</h2>
+        </div>
+
+        <!-- Tambahkan wrapper untuk flex -->
+        <div class="contact-wrapper">
+
+            <!-- Bagian Kiri: Info Kontak -->
+            <div class="contact-info reveal">
+                <h3>JIKA ADA MASUKAN,<br>SILAHKAN HUBUNGI KAMI</h3>
+                <p>
+                    Kami terbuka untuk seluruh santri yang mau memberikan kritik dan saran. Jangan ragu untuk
+                    menghubungi kami melalui informasi kontak di bawah ini.
+                </p>
+                <div class="contact-items">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Alamat Pondok Pesantren</h4>
+                            <p>Jl. Inspeksi Kanal Tamangapa Utara, Bangkala, Kec. Manggala, Kota Makassar, Sulawesi
+                                Selatan 90233</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>ipmaofficial23@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>No. Telpon</h4>
+                            <p>(+62)812-4157-0969</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/history.ipma/?utm_source=ig_web_button_share_sheet"
+                        target="_blank" rel="noopener noreferrer" class="social-link"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" class="social-link"><i
+                            class="fab fa-tiktok"></i></a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="social-link"><i
+                            class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Bagian Kanan: Form -->
+            <div class="contact-form reveal">
+                <form id="contactForm" action="https://formsubmit.co/ipmaofficial23@gmail.com" method="POST">
+                    <!-- Wajib untuk FormSubmit -->
+                    <input type="hidden" name="_subject" value="Pesan Baru dari Website IPMA">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://al-imamashim.my.id/terima-kasih.html">
+
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subjek</label>
+                        <input type="text" id="subject" name="subject" placeholder="Subjek pesan" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" name="message" placeholder="Tulis pesan Anda di sini..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Kirim Pesan
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <i class="fas fa-times lightbox-close" onclick="closeLightbox()"></i>
+        <img src="" alt="Lightbox Image" id="lightbox-img">
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
